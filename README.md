@@ -142,6 +142,10 @@ El repositorio incluye documentación complementaria para revisar el funcionamie
 - **Evidencias:** Directorio `evidencias/`, con capturas de pantalla de las pruebas funcionales.
 - **Informe de verificación:** Archivo [`VERIFICACION.md`](VERIFICACION.md), que contiene el detalle de las pruebas y sus respectivas evidencias.
 
+## Enlace al APK
+
+https://drive.google.com/file/d/1hzG9qTgntQ0-QDnorerH2pqSLZohD34Q/view?usp=sharing
+
 ## Autor
 
 **Alex Suárez**
